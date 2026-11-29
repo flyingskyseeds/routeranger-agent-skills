@@ -1,11 +1,11 @@
 ---
 name: routeranger-operations
-description: Use Routeranger through its public API to search and read records, enter business data, create Invoices, Stops and waiting Routes, and obtain tracking or document links. Supports user-chosen workflows, including imports from existing business and accounting systems. Not for application development or server administration.
+description: Use Routeranger through its public API to search and read records, enter business data, create Invoices, record external payments and adjustments, create Stops and waiting Routes, and obtain tracking or document links. Supports user-chosen workflows, including imports from existing business and accounting systems. Not for application development or server administration.
 license: Apache-2.0
 metadata:
   author: Flyingskyseeds
-  version: "1.1.0"
-  api-version: "1.6.0"
+  version: "1.2.0"
+  api-version: "1.7.0"
 ---
 
 # Routeranger Operations
@@ -41,7 +41,13 @@ When applicable:
 - Create Invoice drafts using selected RR IDs and source data. Issue only when
   authorized, after presenting the saved draft's recipient, lines, dates and totals;
   submit the exact version/review key. Changed terms need fresh review. Issuance
-  sends nothing and records no payment.
+  sends nothing; a saved optional inline payment is recorded atomically on issuance.
+- Mirror authorized external receipts and adjustments using Invoice payments,
+  payment corrections (zero voids a mistake), reviewed Credit / Refund and void
+  endpoints. Reuse RR's Invoice-local limits, original line calculations and live
+  permissions. RR only records these facts; it never collects or returns money.
+  Retain source Invoice/receipt/adjustment mappings and originals to avoid duplicate
+  imports. Read current balances separately from historical success receipts.
 - Create Stops directly or through the Invoice-to-Stop review/create flow. Invoice
   quantities are decimal strings; Stop quantities are whole planned counts. Ask
   rather than round fractions.
@@ -69,5 +75,5 @@ links. Report unresolved work and retain originals rather than polling indefinit
 Success receipts are historical; read records separately for current state.
 
 Report matched/created IDs, requested links/files, completed handoffs and remaining
-issues. The RR API has no general messaging, payments, credit issuance or Route-start
+issues. The RR API has no general messaging, payment-processing or Route-start
 workflow; do not invent alternate calls.
