@@ -2,7 +2,7 @@
 
 Use an agent with Routeranger's public API for workflows you choose. Examples
 include bringing Clients and Products from existing systems into RR, generating
-Invoices, Stops and waiting Routes, and obtaining tracking or Invoice links.
+Invoices with external payments and adjustments, Stops and waiting Routes, and obtaining tracking or Invoice links.
 Agents can also download Invoice PDFs and use your authorized systems to archive
 documents or send links/files to clients and drivers. These are examples, not a
 required sequence or a restriction on other workflows supported by the API.
@@ -22,6 +22,6 @@ by Routeranger.
 - [API guide](https://routeranger.com/api/v1/client/guide.php)
 - [OpenAPI contract](https://routeranger.com/api/v1/client/openapi.php)
 
-Version 1.1.0. This package contains only instructions, agent metadata and the
+Version 1.2.0 (API 1.7). This package contains only instructions, agent metadata and the
 [Apache 2.0 license](LICENSE). The license covers these materials, not the hosted
 service, source systems or customer data.
