@@ -1,7 +1,7 @@
 # Routeranger agent skill
 
 Use an agent with Routeranger's public API for workflows you choose. Examples
-include bringing Clients and Products from existing systems into RR, generating
+include bringing Clients and Products from existing systems into Routeranger, generating
 Invoices with external payments and adjustments, Stops and waiting Routes, and obtaining tracking or Invoice links.
 Agents can also download Invoice PDFs and use your authorized systems to archive
 documents or send links/files to clients and drivers. These are examples, not a
