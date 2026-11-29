@@ -3,7 +3,7 @@ name: routeranger-operations
 description: Use Routeranger through its public API to search and read records, enter business data, create Invoices, record external payments and adjustments, create Stops and waiting Routes, and obtain tracking or document links. Supports user-chosen workflows, including imports from existing business and accounting systems. Not for application development or server administration.
 license: Apache-2.0
 metadata:
-  author: Flyingskyseeds
+  author: Routeranger.com
   version: "1.2.0"
   api-version: "1.7.0"
 ---
