@@ -1,0 +1,4 @@
+interface:
+  display_name: "Routeranger Operations"
+  short_description: "Work with Routeranger records, routes and documents"
+  default_prompt: "Use $routeranger-operations to help me carry out my chosen Routeranger workflow through its public API."
