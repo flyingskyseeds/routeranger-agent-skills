@@ -1,7 +1,7 @@
 # Routeranger agent skill
 
 Use an agent with Routeranger's public API for workflows you choose. Examples
-include bringing Clients, Products and Vehicles from existing systems into Routeranger, generating
+include bringing Clients, Products, Vehicles and Depots from existing systems into Routeranger, generating
 Invoices with external payments and adjustments, Stops and waiting Routes, and obtaining tracking or Invoice links.
 Agents can also download Invoice PDFs and use your authorized systems to archive
 documents or send links/files to clients and drivers. These are examples, not a
@@ -23,6 +23,6 @@ key’s `me.php` capabilities.
 - [API guide](https://routeranger.com/api/v1/client/guide.php)
 - [OpenAPI contract](https://routeranger.com/api/v1/client/openapi.php)
 
-Version 1.3.0 (API 1.8). This package contains only instructions, agent metadata and the
+Version 1.4.0 (API 1.9). This package contains only instructions, agent metadata and the
 [Apache 2.0 license](LICENSE). The license covers these materials, not the hosted
 service, source systems or customer data.
