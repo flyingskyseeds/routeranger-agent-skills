@@ -23,6 +23,6 @@ key’s `me.php` capabilities.
 - [API guide](https://routeranger.com/api/v1/client/guide.php)
 - [OpenAPI contract](https://routeranger.com/api/v1/client/openapi.php)
 
-Version 1.4.0 (API 1.9). This package contains only instructions, agent metadata and the
+Version 1.5.0 (API 1.10). This package contains only instructions, agent metadata and the
 [Apache 2.0 license](LICENSE). The license covers these materials, not the hosted
 service, source systems or customer data.
